@@ -273,3 +273,5 @@ Constitution · 2 versions, from 2022-10-31 (latest in force: 2026-09-25) · <ht
 | Schedule 9 | [schedule-09.md](schedule-09.md) | 0 |  |
 
 `notes.json`: the official amendment footnotes of the Parliament consolidation (192, each with its page and the Articles on that page) and the provisions they mark as repealed (rebuilt by `tools/constitution/append.py`).
+
+`si/` and `ta/`: the Sinhala and Tamil texts of the same edition (as amended up to 31 October 2022), from Parliament's Sinhala and Tamil PDFs (rebuilt by `tools/constitution/append.py native`).
