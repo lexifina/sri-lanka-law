@@ -9,6 +9,10 @@ number, the page, and the Articles whose text begins or continues on that page (
 one of them). Footnotes that repeal a provision are also listed under "status" as state "repealed".
 Each recorded note is checked to occur in the extracted text (whitespace-normalised): N/N match is printed.
 Commit with Kind: documentation.
+
+    python tools/constitution/append.py native [constitution-si.pdf constitution-ta.pdf]
+
+Rebuilds the Sinhala and Tamil texts under constitution/constitution/si/ and ta/ (see native/run.py).
 """
 import json, re, subprocess, sys, urllib.request
 from pathlib import Path
@@ -23,6 +27,11 @@ def norm(s):
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == 'native':
+        sys.argv = sys.argv[1:]
+        sys.path.insert(0, str(Path(__file__).resolve().parent / 'native'))
+        import run
+        return run.main()
     pdf = Path(sys.argv[1]) if len(sys.argv) > 1 else None
     if not pdf:
         pdf = ROOT / 'constitution.pdf'
