@@ -271,3 +271,5 @@ Constitution · 2 versions, from 2022-10-31 (latest in force: 2026-09-25) · <ht
 | Schedule 7 | [schedule-07.md](schedule-07.md) | 0 |  |
 | Schedule 8 | [schedule-08.md](schedule-08.md) | 0 |  |
 | Schedule 9 | [schedule-09.md](schedule-09.md) | 0 |  |
+
+`notes.json`: the official amendment footnotes of the Parliament consolidation (192, each with its page and the Articles on that page) and the provisions they mark as repealed (rebuilt by `tools/constitution/append.py`).
