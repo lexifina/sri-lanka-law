@@ -124,6 +124,7 @@ Constitution · 2 versions, from 2022-10-31 (latest in force: 2026-09-25) · <ht
 | Article 100 | [art-100.md](art-100.md) | 0 |  |
 | Article 101 | [art-101.md](art-101.md) | 0 |  |
 | Article 102 | [art-102.md](art-102.md) | 0 |  |
+| Article 103 | [art-103.md](art-103.md) | 0 |  |
 | Article 104 | [art-104.md](art-104.md) | 0 |  |
 | Article 104A | [art-104a.md](art-104a.md) | 0 |  |
 | Article 104B | [art-104b.md](art-104b.md) | 0 |  |
@@ -155,7 +156,6 @@ Constitution · 2 versions, from 2022-10-31 (latest in force: 2026-09-25) · <ht
 | Article 111L | [art-111l.md](art-111l.md) | 0 |  |
 | Article 111M | [art-111m.md](art-111m.md) | 0 |  |
 | Article 116 | [art-116.md](art-116.md) | 0 |  |
-| Article 117 | [art-117.md](art-117.md) | 0 |  |
 | Article 118 | [art-118.md](art-118.md) | 0 |  |
 | Article 119 | [art-119.md](art-119.md) | 0 |  |
 | Article 120 | [art-120.md](art-120.md) | 0 |  |
